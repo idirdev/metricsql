@@ -1,0 +1,19 @@
+{
+  "name": "@idirdev/metricsql",
+  "version": "1.0.0",
+  "description": "Build SQL queries for metrics/analytics programmatically",
+  "main": "src/index.js",
+  "author": "idirdev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/idirdev/metricsql.git"
+  },
+  "keywords": [],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/index.test.js"
+  }
+}
